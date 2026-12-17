@@ -1,0 +1,16 @@
+{
+  "intent": {
+    "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "channel": "demo-channel",
+    "request_id": "demo-1"
+  },
+  "receipts": [
+    {
+      "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "channel": "demo-channel",
+      "request_id": "demo-1",
+      "video_id": "demo-video",
+      "visibility": "private"
+    }
+  ]
+}

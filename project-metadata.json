@@ -1,0 +1,54 @@
+{
+  "schema_version": "1.0",
+  "name": "unlimitedbd-video-publication-reconciler",
+  "title": "UnlimitedBD Video Publication Reconciler",
+  "summary": "Reconcile a trusted upload intent against observed provider receipts without replaying ambiguous uploads or exposing the wrong channel.",
+  "collection": "UnlimitedBD Labs",
+  "attribution": "Created and owned by Shoukhin.",
+  "license": "MIT",
+  "language": "Python",
+  "runtime": "Python 3.10+",
+  "dependencies": "Python standard library",
+  "interface": {
+    "kind": "cli",
+    "example": "python tool.py example.json",
+    "inputs": "Bounded JSON object using the documented synthetic example schema.",
+    "outputs": "Deterministic JSON audit report; no external side effects.",
+    "limitations": "No provider API or upload capability. Receipt authenticity and exhaustive remote discovery must be established externally; unknown state is never permission to retry."
+  },
+  "source_files": [
+    "core.py",
+    "tool.py",
+    "example.json"
+  ],
+  "test_files": [
+    "test_core.py"
+  ],
+  "test_command": "python -m unittest -v",
+  "topics": [
+    "video-publishing",
+    "idempotency",
+    "reconciliation",
+    "release-engineering",
+    "python",
+    "open-source",
+    "unlimitedbd-labs",
+    "automation"
+  ],
+  "hashtags": [
+    "#VideoPublishing",
+    "#Idempotency",
+    "#Reconciliation",
+    "#ReleaseEngineering",
+    "#Python",
+    "#OpenSource",
+    "#UnlimitedbdLabs",
+    "#Automation"
+  ],
+  "docs": {
+    "readme": "README.md",
+    "llms": "llms.txt"
+  },
+  "discovery_text": "Reconcile a trusted upload intent against observed provider receipts without replaying ambiguous uploads or exposing the wrong channel. No provider API or upload capability. Receipt authenticity and exhaustive remote discovery must be established externally; unknown state is never permission to retry.",
+  "metadata_format": "UnlimitedBD Labs custom discovery metadata; not execution authorization."
+}

@@ -1,0 +1,9 @@
+# UnlimitedBD Video Publication Reconciler
+
+> Reconcile a trusted upload intent against observed provider receipts without replaying ambiguous uploads or exposing the wrong channel.
+
+- [README](README.md): usage, example and limitations.
+- [Metadata](project-metadata.json): discovery and integration contract.
+- [Core](core.py): offline audit function.
+
+No provider API or upload capability. Receipt authenticity and exhaustive remote discovery must be established externally; unknown state is never permission to retry.
